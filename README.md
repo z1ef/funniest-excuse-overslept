@@ -9,7 +9,7 @@ One-line excuse for oversleeping, entered in make.fun's "The Funniest Excuse You
 ## Run it
 
 ```sh
-python3 -P -s main.py
+node main.ts
 ```
 
 ---
